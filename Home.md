@@ -1,7 +1,7 @@
 Welcome to the godot_oculus_quest_toolkit wiki!
 
 # Tutorials
-ToDo :-)
+ToDo :-)... soon ;-)
 
 
 # Toolkit design and usage
@@ -9,7 +9,7 @@ The idea of this toolkit is to provide each feature as a .scn file in the [OQ_To
 folder that can be used via drag-n-drop on the appropriate base node in the scene.
 Examples of how these .scn files can be used can be found in the [demo_scenes/](demo_scenes/) folder.
 
-[Feature Documentation](Feature Documentation)
+Moe details can be found in the [Feature Documentation](Feature-Documentation)
 
 ## Basic setup
 The glue logic of the nodes depends on a single global autoload and requires to use the
