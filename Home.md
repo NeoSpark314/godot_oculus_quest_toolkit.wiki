@@ -1,13 +1,25 @@
+# Godot Oculus Quest Toolkit
+
 Welcome to the godot_oculus_quest_toolkit wiki!
 
-# Tutorials
+## Tutorials
 ToDo :-)... soon ;-)
 
+## Getting Started
+### Running the included demos
+For convenience this repository includes already prebuild versions of the 
+godot oculus mobile plugin ([Godot Oculus Mobile](https://github.com/GodotVR/godot_oculus_mobile))
+and  an android debug package. The included demo scene is directly exportable without
+any modifications needed.
+You need to use a recent build of Godot 3.2 (at the time of writing https://godotengine.org/article/dev-snapshot-godot-3-2-beta-3). Prebuild dev snapshot versions can be also downloaded form [https://hugo.pro/projects/godot-builds/](https://hugo.pro/projects/godot-builds/).
+You then need to have adb and jarsigner setup inside Godot->Editor->Editor Settings->Export->Android ([details can be found here](https://docs.godotengine.org/en/latest/getting_started/workflow/export/exporting_for_android.html)), connect your Quest to your PC and press the deploy button:
 
-# Toolkit design and usage
-The idea of this toolkit is to provide each feature as a .scn file in the [OQ_Toolkit/](OQ_Toolkit/)
+![deploy](https://raw.githubusercontent.com/NeoSpark314/godot_oculus_quest_toolkit/master/doc/images/godot_deploy_to_android.jpg)
+
+## Toolkit design and usage
+The idea of this toolkit is to provide each feature as a .scn file in the [OQ_Toolkit/](https://github.com/NeoSpark314/godot_oculus_quest_toolkit/tree/master/OQ_Toolkit/)
 folder that can be used via drag-n-drop on the appropriate base node in the scene.
-Examples of how these .scn files can be used can be found in the [demo_scenes/](demo_scenes/) folder.
+Examples of how these .scn files can be used can be found in the [demo_scenes/](https://github.com/NeoSpark314/godot_oculus_quest_toolkit/tree/master/demo_scenes/) folder.
 
 Moe details can be found in the [Feature Documentation](Feature-Documentation)
 
@@ -35,18 +47,8 @@ To add now features to the individual nodes the subfolders in the `OQ_Toolkit/` 
 that can be added via drag and drop to the respective ARVR nodes in your scene.
 
 This is an example of the physics demo scene running on desktop using the `QO_ARVROrigin/Feature_VRSimulator.tscn` node. You can see the feature setup in the scene tree on the left:
-![simulator_example](doc/images/simulator_example.jpg?raw=true)
+![simulator_example](https://raw.githubusercontent.com/NeoSpark314/godot_oculus_quest_toolkit/master/doc/images/simulator_example.jpg)
 
-# Getting Started
-## Running the included demos
-For convenience this repository includes already prebuild versions of the 
-godot oculus mobile plugin ([Godot Oculus Mobile](https://github.com/GodotVR/godot_oculus_mobile))
-and  an android debug package. The included demo scene is directly exportable without
-any modifications needed.
-You need to use a recent build of Godot 3.2 (at the time of writing https://godotengine.org/article/dev-snapshot-godot-3-2-beta-3). Prebuild dev snapshot versions can be also downloaded form [https://hugo.pro/projects/godot-builds/](https://hugo.pro/projects/godot-builds/).
-You then need to have adb and jarsigner setup inside Godot->Editor->Editor Settings->Export->Android ([details can be found here](https://docs.godotengine.org/en/latest/getting_started/workflow/export/exporting_for_android.html)), connect your Quest to your PC and press the deploy button:
-
-![deploy](https://raw.githubusercontent.com/NeoSpark314/godot_oculus_quest_toolkit/master/doc/images/godot_deploy_to_android.jpg)
 
 ## A note about performance
 The Oculus Quest uses a mobile chip for rendering, has a high resolution display and needs to render the scene for each eye.
