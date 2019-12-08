@@ -3,9 +3,37 @@ Welcome to the godot_oculus_quest_toolkit wiki!
 # Tutorials
 ToDo :-)
 
-# Features
-Functionality for the main ARVR nodes is provided via `Features` that can be attached via drag and drop to the correct parent. Features often provide several settings in the Inspector to be configured. You find a feature in the subfolder with the name of the expected parent node.
 
+# Toolkit design and usage
+The idea of this toolkit is to provide each feature as a .scn file in the [OQ_Toolkit/](OQ_Toolkit/)
+folder that can be used via drag-n-drop on the approriate base node in the scene.
+Examples of how these .scn files can be used can be found in the [demo_scenes/](demo_scenes/) folder.
+
+## Basic setup
+The glue logic of the nodes depends on a single global autoload and requires to use the
+provided `OQ_ARVROrigin.tscn, OQ_ARVRCamera.tscn, OQ_LeftController.tscn, OQ_RightController.tscn`
+to be used instead of the ARVR base classes. The steps for a simple setup in your own scene are
+
+1. copy the `OQ_Toolkit` folder and the `addons` folder to your project.
+2. Under Project->Project Settings->AutoLoad add `OQ_Toolkit/vr_autload.gd` with the name *vr*.
+3. Setup in you main scene the ARVR nodes (via drag and drop) as:
+   - SceneRoot
+     - OQ_ARVROrigin
+       - OQ_ARVRCamera
+       - OQ_LeftController
+       - OQ_RightController
+
+4. In your main `_ready()` function call
+   ```
+   func _ready():
+	vr.initialize();
+    ```
+
+To add now features to the individual nodes the subfolders in the `OQ_Toolkit/` folder contain scripts
+that can be added via drag and drop to the respective ARVR nodes in your scene.
+
+This is an example of the physics demo scene running on desktop using the `QO_ARVROrigin/Feature_VRSimulator.tscn` node. You can see the feature setup in the scene tree on the left:
+![simulator_example](doc/images/simulator_example.jpg?raw=true)
 
 # Getting Started
 ## Running the included demos
