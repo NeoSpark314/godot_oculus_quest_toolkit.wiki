@@ -1,5 +1,7 @@
 # OQ_Toolkit feature documentation
-This is a short overview of the available nodes in the OQ_Toolkit. The best place to see the nodes in action is to have a look at the example scenes in [demo_scenes/](demo_scenes/).
+This is a short overview of the available nodes in the OQ_Toolkit. The best place to see the nodes in action is to have a look at the example scenes in [demo_scenes/](https://github.com/NeoSpark314/godot_oculus_quest_toolkit/tree/master/demo_scenes/).
+
+Features will usually provide additional options inside the Inspector when the respective node is selected.
 
 ## vr_autoload.gd
 This file needs to be registers as an autoload with the global name `vr` in your project. It contains the `vr.intialize()` function that needs to be called on application start and also is used as the central place to sync between features.
@@ -40,6 +42,11 @@ move the player downwards.
 Adding this to your scene allows to interact/change the ARVROrigin and ARVRCamera and ARVRController
 via keyboard commands to allow some basic testing of functionality without the need to deploy to
 the Oculus Quest. This will be ignored when the variable `vr.inVR` is true and thus does not need to be removed when running on oculus quest.
+
+**Feature_VRRecorder.tscn**:
+This allows to record position, orientation and other things on the Oculus Quest into a .json file and then play it back on desktop for easier feature development and debugging. It is useful for example when building a gesture detection system or debugging more complex (tracking based) interactions for which the Feature_VRSimulator is not sufficient.
+
+More details can be found at [Feature_VRRecorder](Feature_VRRecorder)
 
 **Locomotion_Stick.tscn**:
 Moves and/or rotates the origin based on joystick input.
