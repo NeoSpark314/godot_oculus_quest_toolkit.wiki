@@ -49,6 +49,13 @@ that can be added via drag and drop to the respective ARVR nodes in your scene.
 This is an example of the physics demo scene running on desktop using the `QO_ARVROrigin/Feature_VRSimulator.tscn` node. You can see the feature setup in the scene tree on the left:
 ![simulator_example](https://raw.githubusercontent.com/NeoSpark314/godot_oculus_quest_toolkit/master/doc/images/simulator_example.jpg)
 
+## Hand Tracking
+For hand tracking to work on the oculus quest you need to have these settings in your AndroidManifest.xml:
+```
+<uses-permission android:name="oculus.permission.handtracking" />
+<uses-feature android:name="oculus.software.handtracking" android:required="false" />
+```
+These settings are included in the binary package that is part of the godot_oculus_quest_toolkit repository but if you build your own you need to make sure to include these. Else the application will tell you that controllers are required.
 
 ## A note about performance
 The Oculus Quest uses a mobile chip for rendering, has a high resolution display and needs to render the scene for each eye.
