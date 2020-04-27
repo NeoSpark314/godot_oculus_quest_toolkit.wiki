@@ -57,6 +57,11 @@ For hand tracking to work on the oculus quest you need to have these settings in
 ```
 These settings are included in the binary package that is part of the godot_oculus_quest_toolkit repository but if you build your own you need to make sure to include these. Else the application will tell you that controllers are required.
 
+## Scene Changes
+Normal scene changes can be fairly jarring in VR as the view freezes while the next scene is loaded. To combat this there is a utility: `vr.switch_scene("res://next_scene.tscn")` which will fade the view to black, load, then fade back in.
+
+In order to use this you must first set `vr.scene_switch_root` to the scene that is being switched away from. Usually as such: `vr.scene_switch_root = self`. In order to allow for script children of the scene root to call `vr.switch_scene()` without having to worry about who the actual scene root is, you should set `vr.scene_switch_root` once per screen, in your top level scene.
+
 ## A note about performance
 The Oculus Quest uses a mobile chip for rendering, has a high resolution display and needs to render the scene for each eye.
 It is thus severely limited in it's computational power. Performance if of utmost importance for VR and having a stable framerate is essential!
