@@ -1,8 +1,6 @@
 Feature_MixedRealityCapture
 ==========================
 
-Mixed Reality Capture (MRC) support is still in a prototypical state. It is available in the experimental branch of the toolkit for godot 3.2: https://github.com/NeoSpark314/godot_oculus_quest_toolkit/tree/experimental
-
 Here is a short video created with the Godot Quest MRC Plugin:
 
 [![Video of the Godot MRC Plugin in action](https://img.youtube.com/vi/LDKzn48-3cs/0.jpg)](https://www.youtube.com/watch?v=LDKzn48-3cs)
