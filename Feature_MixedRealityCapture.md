@@ -5,7 +5,7 @@ Here is a short video created with the Godot Quest MRC Plugin:
 
 [![Video of the Godot MRC Plugin in action](https://img.youtube.com/vi/LDKzn48-3cs/0.jpg)](https://www.youtube.com/watch?v=LDKzn48-3cs)
 
-In the current state (written 08.05.2020) it is also required to use the prebuild godot_oculus_mobile version that is part of this repository in https://github.com/NeoSpark314/godot_oculus_quest_toolkit/tree/experimental/addons/godot_ovrmobile and the prebuild https://github.com/NeoSpark314/godot_oculus_quest_toolkit/tree/experimental/bin/android_debug.apk export template (set it in your quest export settings under Export -> Options -> Custom Template -> Debug) as there are added functions/fixes required that are not yet part of the main godot branch.
+In the current state (written 08.05.2020) it is also required to use the prebuild godot_oculus_mobile version that is part of this repository in https://github.com/NeoSpark314/godot_oculus_quest_toolkit/tree/master/addons/godot_ovrmobile and the prebuild https://github.com/NeoSpark314/godot_oculus_quest_toolkit/tree/master/bin/android_debug.apk export template (set it in your quest export settings under Export -> Options -> Custom Template -> Debug) as there are added functions/fixes required that are not yet part of the main godot branch.
 
 For a general introduction on how to use the Oculus MRC with the Quest checkout this great tutorial by Virtual Reality Oasis: 
 
