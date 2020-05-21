@@ -29,7 +29,7 @@ provided `OQ_ARVROrigin.tscn, OQ_ARVRCamera.tscn, OQ_LeftController.tscn, OQ_Rig
 to be used instead of the ARVR base classes. The steps for a simple setup in your own scene are
 
 1. copy the `OQ_Toolkit` folder and the `addons` folder to your project.
-2. Under Project->Project Settings->AutoLoad add `OQ_Toolkit/vr_autload.gd` with the name *vr*.
+2. Under Project->Project Settings->AutoLoad add `OQ_Toolkit/vr_autoload.gd` with the name *vr*.
 3. Setup in you main scene the ARVR nodes (via drag and drop) as:
    - SceneRoot
      - OQ_ARVROrigin
