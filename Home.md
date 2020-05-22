@@ -21,7 +21,7 @@ The idea of this toolkit is to provide each feature as a .scn file in the [OQ_To
 folder that can be used via drag-n-drop on the appropriate base node in the scene.
 Examples of how these .scn files can be used can be found in the [demo_scenes/](https://github.com/NeoSpark314/godot_oculus_quest_toolkit/tree/master/demo_scenes/) folder.
 
-Moe details can be found in the [Feature Documentation](Feature-Documentation)
+More details can be found in the [Overview of Features](Overview-of-Features)
 
 ## Basic setup
 The glue logic of the nodes depends on a single global autoload and requires to use the
