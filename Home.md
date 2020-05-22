@@ -49,6 +49,19 @@ that can be added via drag and drop to the respective ARVR nodes in your scene.
 This is an example of the physics demo scene running on desktop using the `QO_ARVROrigin/Feature_VRSimulator.tscn` node. You can see the feature setup in the scene tree on the left:
 ![simulator_example](https://raw.githubusercontent.com/NeoSpark314/godot_oculus_quest_toolkit/master/doc/images/simulator_example.jpg)
 
+## Controller Buttons/Stick Access
+In the current version controller button presses are handled via the globally available functions `vr.button_pressed(button_id); vr.button_just_pressed(button_id); vr.button_just_released(button_id)`
+The button mapping enum can be found here: https://github.com/NeoSpark314/godot_oculus_quest_toolkit/blob/9d1775fdc19a8539148f3182ded8371ad7249234/OQ_Toolkit/vr_autoload.gd#L170
+
+Due to some internal decisions this only works robustly when called from inside the `_physics_process(dt)` function. So make sure all your button handling is in the physics process. 
+
+Example of using it:
+```
+func _physics_process(dt):
+  if (vr.button_just_pressed(vr.BUTTON.ENTER)):
+    do_something();
+```
+
 ## Hand Tracking
 For hand tracking to work on the oculus quest you need to have these settings in your AndroidManifest.xml:
 ```
