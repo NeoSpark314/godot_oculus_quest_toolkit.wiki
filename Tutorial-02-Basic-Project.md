@@ -1,5 +1,5 @@
 # Creating a Basic Project
-If everything in [Tutorial 01 Setup](Tutorial-01-Setup.md) was successfull setting up your own project can be done with the following steps.
+If everything in [Tutorial 01 Setup](Tutorial-01-Setup) was successful setting up your own project can be done with the following steps.
 
 ## Step 1: Create a new project
 First create a new project using the Godot Project Manager selecting OpenGL ES 2.0 as Renderer:
