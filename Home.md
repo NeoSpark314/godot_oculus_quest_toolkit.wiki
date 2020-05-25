@@ -4,7 +4,7 @@ Welcome to the godot_oculus_quest_toolkit wiki!
 
 ## Tutorials
 - [Tutorial 01 Setup](https://github.com/NeoSpark314/godot_oculus_quest_toolkit/wiki/Tutorial-01-Setup)
-
+- [Tutorial 02 Basic Project](https://github.com/NeoSpark314/godot_oculus_quest_toolkit/wiki/Tutorial-02-Basic-Project)
 
 ## Toolkit design and usage
 The idea of this toolkit is to provide each feature as a .scn file in the [OQ_Toolkit/](https://github.com/NeoSpark314/godot_oculus_quest_toolkit/tree/master/OQ_Toolkit/)
