@@ -90,6 +90,6 @@ Done. You can now view the (slightly too small) scene directly in you headset. I
 
 ![questroom](images/tutorials/02_quest_room.jpg)
 
-If you want you can now adjust the scale of the room in the inspector to be closer to real world size by seting it to (2, 2, 2).
+If you want you can now adjust the scale of the room in the inspector to be closer to real world size by setting it to (2, 2, 2).
 
 Have fun!
