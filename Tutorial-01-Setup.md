@@ -15,7 +15,9 @@ Setup your Oculus Quest for development. You can find the official documentation
 Now you are ready to test your setup. Go to [https://github.com/NeoSpark314/godot_oculus_quest_toolkit](https://github.com/NeoSpark314/godot_oculus_quest_toolkit) and download (or clone) the latest version of the godot_oculus_quest_toolkit. It includes several demo scenes that you can now try both on desktop as well as on your Oculus Quest.
 
 ### Testing on desktop
-Import and open the godot_oculus_quest_toolkit folder from the Godot project manager. The demo scenes and toolkit should now be imported. If you launch the project via the godot Play button you should be able to see the demo scenes running on desktop in test mode.
+Import and open the godot_oculus_quest_toolkit folder from the Godot project manager. The demo scenes and toolkit should now be imported. If you launch the project via the godot Play button you should be able to see the demo scenes running on desktop in test mode:
+
+![deskoptexample](images/godot_toolkit_desktop_example.jpg)
 
 ### Testing on your Oculus Quest
 If you setup everything correctly Android development you should also see the small Android button on the top right in godot when you connect your Oculus Quest to your PC:
@@ -23,4 +25,6 @@ If you setup everything correctly Android development you should also see the sm
 ![deploy](https://raw.githubusercontent.com/NeoSpark314/godot_oculus_quest_toolkit/master/doc/images/godot_deploy_to_android.jpg)
 
 Clicking this build the .apk, install it on your quest and launch it. You should then be able to explore the demo scenes on your Quest in VR.
+
+
 

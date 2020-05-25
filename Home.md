@@ -76,3 +76,27 @@ I would **strongly** suggest to **always** use a tool like the [OVR Metrics Tool
 Even a minor change (like a transparent UI element) might heavily impact the performance and result in an unplayable application/game. These things are hard to find after several changes occurred and extremely time consuming to track down. 
 
 Two talks on YouTube from OC5 that provide a good introduction to performance on Quest are [Porting Your App to Oculus Quest](https://www.youtube.com/watch?v=JvMQUz0g_Tk) and [Reinforcing Mobile Performance with RenderDoc](https://www.youtube.com/watch?v=CQxkE_56xMU).
+
+
+## Some general tips
+
+### Log messages:
+To see the debug log messages from your application while it is running on the quest you need to use the `adb` tool. Use the following command line to see the relevant log messages from your shell
+```
+$ adb logcat -s godot:* GodotOVRMobile:*
+```
+
+### Connect adb via wifi
+You can connect your quest via wifi to `adb`. For this you need to activate it while it is still connected via cable using
+```
+$ adb tcpip 5555
+```
+You can query your device ip address via
+```
+$ adb shell ip route
+```
+Once activate you can then connect via
+```
+adb connect xxx.xxx.xxx.xxx:5555
+```
+Please note that you need to acivate it again after your quest was rebooted.
