@@ -3,18 +3,8 @@
 Welcome to the godot_oculus_quest_toolkit wiki!
 
 ## Tutorials
-ToDo :-)... soon ;-)
+- [Tutorial 01 Setup](https://github.com/NeoSpark314/godot_oculus_quest_toolkit/wiki/Tutorial-01-Setup)
 
-## Getting Started
-### Running the included demos
-For convenience this repository includes already prebuild versions of the 
-godot oculus mobile plugin ([Godot Oculus Mobile](https://github.com/GodotVR/godot_oculus_mobile))
-and  an android debug package. The included demo scene is directly exportable without
-any modifications needed.
-You need to use a recent build of Godot 3.2 (at the time of writing https://godotengine.org/article/dev-snapshot-godot-3-2-beta-3). Prebuild dev snapshot versions can be also downloaded form [https://hugo.pro/projects/godot-builds/](https://hugo.pro/projects/godot-builds/).
-You then need to have adb and jarsigner setup inside Godot->Editor->Editor Settings->Export->Android ([details can be found here](https://docs.godotengine.org/en/latest/getting_started/workflow/export/exporting_for_android.html)), connect your Quest to your PC and press the deploy button:
-
-![deploy](https://raw.githubusercontent.com/NeoSpark314/godot_oculus_quest_toolkit/master/doc/images/godot_deploy_to_android.jpg)
 
 ## Toolkit design and usage
 The idea of this toolkit is to provide each feature as a .scn file in the [OQ_Toolkit/](https://github.com/NeoSpark314/godot_oculus_quest_toolkit/tree/master/OQ_Toolkit/)
