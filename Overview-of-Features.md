@@ -52,7 +52,17 @@ More details can be found at [Feature_VRRecorder](Feature_VRRecorder)
 Moves and/or rotates the origin based on joystick input.
 
 ## OQ_ARVRCamera
-Nothing here yet (planned is fade to black and movement vignette...)
+
+**Feature_StereoPanorama.tscn**:
+This node renders an omni-directional stereo image. The image needs to be in lat-long format with the upper half representing the left eye. 
+Tools like blender are able to render omni-directional stereo images (see for example here: https://veer.tv/blog/blender-tutorial-how-to-render-a-3d-vr-video-from-blender/)
+
+More details about the omni-direcitonal stereo format and how it can be created can be found here https://developers.google.com/vr/jump/rendering-ods-content.pdf.
+
+The image below is the one used in the stereo panorama demo scene:
+![sponza_2k_ods](https://raw.githubusercontent.com/NeoSpark314/godot_oculus_quest_toolkit/experimental/demo_scenes/data/sponza_2k_ods.webp)
+
+The current implementation renders a large quad attached to the camera. You will need to tweak this to your far plane especially if you want to use it as a background together with a 3D scene.
 
 ## OQ_ARVRController
 
