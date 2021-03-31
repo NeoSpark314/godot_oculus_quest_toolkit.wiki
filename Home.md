@@ -13,6 +13,9 @@ Examples of how these .scn files can be used can be found in the [demo_scenes/](
 
 More details can be found in the [Overview of Features](Overview-of-Features)
 
+The design of the toolkit allows to also target other devices than the Oculus Quest:
+- [Using the toolkit with WebXR](https://github.com/NeoSpark314/godot_oculus_quest_toolkit/wiki/Web-XR)
+
 ## Basic setup
 The glue logic of the nodes depends on a single global autoload and requires to use the
 provided `OQ_ARVROrigin.tscn, OQ_ARVRCamera.tscn, OQ_LeftController.tscn, OQ_RightController.tscn`
